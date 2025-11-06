@@ -30,7 +30,7 @@ const Users = sequelize.define('Users', {
     }
 }, {
     tableName : 'users',
-    timestamps : false
+    timestamps: false,
 });
 
 module.exports = Users;
